@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Bài tập nhóm</title>
+  </head>
+  <body>
+    <form>
+      <label>Họ và tên</label><br />
+      <input type="text" /><br />
+      <lable>Email</lable><br />
+      <input type="email" /><br />
+      <lable>Tuổi</lable><br />
+      <input type="number" /><br />
+      <lable for="congviec">Hiện tại bạn đang làm gì ? </lable> <br />
+      <select id="congviec" name="congviec">
+        <option value="student">Sinh viên</option>
+        <option value="teacher">Giảng viên</option>
+        <option value="worker">Người đi làm</option></select
+      ><br />
+      <lable>Bạn sễ giới thiệu công việc IT cho bạn bè khác chứ ?</lable><br />
+      <lable><input type="radio" />Có</lable><br />
+      <lable><input type="radio" />Không</lable><br />
+      <lable><input type="radio" />Có thể</lable><br />
+      <lable>Ngôn ngữ lập trình và farmework nào bạn đã biết ?</lable><br />
+      <label><input type="radio" name="language" value="java" /> Java</label
+      ><br />
+      <label><input type="radio" name="language" value="csharp" /> C#</label
+      ><br />
+      <label><input type="radio" name="language" value="python" /> Python</label
+      ><br />
+      <button onclick="submit">Gửi</button>
+    </form>
+  </body>
+</html>
